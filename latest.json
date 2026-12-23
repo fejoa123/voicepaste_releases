@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "0.1.32",
-  "apk": "apks/VoicePaste-0.1.32.apk",
-  "sha256": "b6f1836495f4a4577f1e09b31fcca54ac6a6231a463b4d0d26bd03546dc8ba3b",
-  "notes": "Short messages stay in one paragraph: Smart Format no longer puts a blank line after every sentence in chats and AI apps. Paragraphs you ask for and lists are unchanged. Also fixes '100 %' coming out with a stray space."
+  "versionCode": 33,
+  "versionName": "0.1.33",
+  "apk": "apks/VoicePaste-0.1.33.apk",
+  "sha256": "7df0b6eb966c331a1fb56de61729ca4ea96fb45abf15f3a1172347dae4f9b4cd",
+  "notes": "Keeps dictating when Groq's daily limit runs out: add a DeepInfra or Deepgram key under Settings, Backup services. Without one it uses Groq's other Whisper model's separate allowance. Limit messages now say how long to wait."
 }
